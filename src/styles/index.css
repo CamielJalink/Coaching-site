@@ -41,9 +41,62 @@ body {
 }
 
 header {
-  display: flex;
-  justify-content: flex-end;
   padding: 16px 24px;
+  border-bottom: 1px solid #dddddd;
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.main-nav ul {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.main-nav a {
+  text-decoration: none;
+  color: #111111;
+  padding: 4px 2px;
+}
+
+/* React Router's NavLink adds aria-current="page" to the active link
+   automatically — this just gives that state a visible signal too, so
+   sighted users get the same "you are here" information. */
+.main-nav a[aria-current='page'] {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  font-weight: 600;
+}
+
+.page-placeholder {
+  border: 2px dashed #bbbbbb;
+  border-radius: 4px;
+  padding: 32px;
+  color: #444444;
+}
+
+.page-placeholder .eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  font-size: 0.75rem;
+  color: #8a6d1f;
+  font-weight: 600;
+  margin: 0 0 12px;
+}
+
+.site-footer {
+  padding: 32px 24px;
+  color: #666666;
+  border-top: 1px solid #dddddd;
+  margin-top: 48px;
 }
 
 .language-toggle {

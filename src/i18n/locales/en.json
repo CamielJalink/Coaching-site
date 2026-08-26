@@ -3,7 +3,12 @@
     "title": "Coaching Site"
   },
   "nav": {
-    "skipToContent": "Skip to main content"
+    "skipToContent": "Skip to main content",
+    "mainLabel": "Main",
+    "home": "Home",
+    "about": "About",
+    "approach": "Approach",
+    "contact": "Contact"
   },
   "language": {
     "label": "Language",
@@ -14,8 +19,34 @@
       "sv": "Swedish"
     }
   },
-  "placeholder": {
-    "heading": "Boilerplate ready.",
-    "body": "This is the empty project shell — routing, translations, and accessibility scaffolding are wired up. Real pages and content come next."
+  "pages": {
+    "home": {
+      "eyebrow": "Placeholder — Home",
+      "heading": "Home page content not written yet.",
+      "body": "This is where the hero, a short intro, and a testimonials section will eventually live."
+    },
+    "about": {
+      "eyebrow": "Placeholder — About",
+      "heading": "About page content not written yet.",
+      "body": "This is where the coaching story and background will go."
+    },
+    "approach": {
+      "eyebrow": "Placeholder — Approach",
+      "heading": "Approach page content not written yet.",
+      "body": "This is where the coaching process/stages will be explained."
+    },
+    "contact": {
+      "eyebrow": "Placeholder — Contact",
+      "heading": "Contact page content not written yet.",
+      "body": "This is where a contact form or booking link will go."
+    },
+    "notFound": {
+      "heading": "Page not found.",
+      "body": "There's nothing at this address.",
+      "link": "Back to home"
+    }
+  },
+  "footer": {
+    "placeholder": "Footer content not written yet."
   }
 }

@@ -3,7 +3,12 @@
     "title": "Coaching Website"
   },
   "nav": {
-    "skipToContent": "Ga naar de hoofdinhoud"
+    "skipToContent": "Ga naar de hoofdinhoud",
+    "mainLabel": "Hoofdmenu",
+    "home": "Home",
+    "about": "Over mij",
+    "approach": "Aanpak",
+    "contact": "Contact"
   },
   "language": {
     "label": "Taal",
@@ -14,8 +19,34 @@
       "sv": "Zweeds"
     }
   },
-  "placeholder": {
-    "heading": "Basisstructuur klaar.",
-    "body": "Dit is de lege projectstructuur — routering, vertalingen en toegankelijkheid zijn opgezet. Echte pagina's en inhoud volgen hierna."
+  "pages": {
+    "home": {
+      "eyebrow": "Placeholder — Home",
+      "heading": "Inhoud homepagina nog niet geschreven.",
+      "body": "Hier komen straks de hero, een korte introductie en een sectie met testimonials."
+    },
+    "about": {
+      "eyebrow": "Placeholder — Over mij",
+      "heading": "Inhoud 'Over mij' nog niet geschreven.",
+      "body": "Hier komt het verhaal en de achtergrond van de coaching praktijk."
+    },
+    "approach": {
+      "eyebrow": "Placeholder — Aanpak",
+      "heading": "Inhoud 'Aanpak' nog niet geschreven.",
+      "body": "Hier wordt het coachingsproces/de fases uitgelegd."
+    },
+    "contact": {
+      "eyebrow": "Placeholder — Contact",
+      "heading": "Inhoud 'Contact' nog niet geschreven.",
+      "body": "Hier komt een contactformulier of boekingslink."
+    },
+    "notFound": {
+      "heading": "Pagina niet gevonden.",
+      "body": "Er is niets op dit adres.",
+      "link": "Terug naar home"
+    }
+  },
+  "footer": {
+    "placeholder": "Footer-inhoud nog niet geschreven."
   }
 }

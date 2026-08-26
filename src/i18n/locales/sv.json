@@ -3,7 +3,12 @@
     "title": "Coachningswebbplats"
   },
   "nav": {
-    "skipToContent": "Hoppa till huvudinnehållet"
+    "skipToContent": "Hoppa till huvudinnehållet",
+    "mainLabel": "Huvudmeny",
+    "home": "Hem",
+    "about": "Om mig",
+    "approach": "Metod",
+    "contact": "Kontakt"
   },
   "language": {
     "label": "Språk",
@@ -14,8 +19,34 @@
       "sv": "Svenska"
     }
   },
-  "placeholder": {
-    "heading": "Grundstruktur klar.",
-    "body": "Det här är den tomma projektstrukturen — routing, översättningar och tillgänglighet är uppsatta. Riktiga sidor och innehåll kommer härnäst."
+  "pages": {
+    "home": {
+      "eyebrow": "Platshållare — Hem",
+      "heading": "Innehåll för startsidan är inte skrivet än.",
+      "body": "Här kommer hero-sektionen, en kort introduktion och en sektion med omdömen."
+    },
+    "about": {
+      "eyebrow": "Platshållare — Om mig",
+      "heading": "Innehåll för 'Om mig' är inte skrivet än.",
+      "body": "Här kommer berättelsen och bakgrunden till coachningsverksamheten."
+    },
+    "approach": {
+      "eyebrow": "Platshållare — Metod",
+      "heading": "Innehåll för 'Metod' är inte skrivet än.",
+      "body": "Här förklaras coachningsprocessens olika steg."
+    },
+    "contact": {
+      "eyebrow": "Platshållare — Kontakt",
+      "heading": "Innehåll för 'Kontakt' är inte skrivet än.",
+      "body": "Här kommer ett kontaktformulär eller en bokningslänk."
+    },
+    "notFound": {
+      "heading": "Sidan hittades inte.",
+      "body": "Det finns inget på den här adressen.",
+      "link": "Tillbaka till startsidan"
+    }
+  },
+  "footer": {
+    "placeholder": "Sidfotens innehåll är inte skrivet än."
   }
 }
