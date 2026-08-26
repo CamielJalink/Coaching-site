@@ -1,0 +1,21 @@
+{
+  "meta": {
+    "title": "Coachningswebbplats"
+  },
+  "nav": {
+    "skipToContent": "Hoppa till huvudinnehållet"
+  },
+  "language": {
+    "label": "Språk",
+    "switchTo": "Byt språk till {{language}}",
+    "names": {
+      "en": "Engelska",
+      "nl": "Nederländska",
+      "sv": "Svenska"
+    }
+  },
+  "placeholder": {
+    "heading": "Grundstruktur klar.",
+    "body": "Det här är den tomma projektstrukturen — routing, översättningar och tillgänglighet är uppsatta. Riktiga sidor och innehåll kommer härnäst."
+  }
+}

@@ -1,0 +1,74 @@
+:root {
+  color-scheme: light;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+}
+
+/* Visible keyboard focus everywhere — WCAG 2.4.7 (Focus Visible).
+   Never remove this without replacing it with something at least as
+   visible; "outline: none" with nothing in its place is one of the
+   most common WCAG failures in the wild. */
+:focus-visible {
+  outline: 3px solid #1b4dff;
+  outline-offset: 2px;
+}
+
+/* Skip link: hidden off-screen (not display:none — that would remove it
+   from the accessibility tree and the tab order) until it receives
+   keyboard focus, at which point it becomes visible at the top of the
+   page. */
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  z-index: 100;
+  background: #ffffff;
+  color: #111111;
+  padding: 12px 20px;
+  border: 2px solid #1b4dff;
+}
+
+.skip-link:focus {
+  left: 12px;
+  top: 12px;
+}
+
+header {
+  display: flex;
+  justify-content: flex-end;
+  padding: 16px 24px;
+}
+
+.language-toggle {
+  display: flex;
+  gap: 8px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.language-toggle button {
+  font: inherit;
+  padding: 6px 12px;
+  border: 1px solid #111111;
+  background: #ffffff;
+  cursor: pointer;
+}
+
+.language-toggle button[aria-current='true'] {
+  background: #111111;
+  color: #ffffff;
+}
+
+main {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 64px 24px;
+}

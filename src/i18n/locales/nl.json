@@ -1,0 +1,21 @@
+{
+  "meta": {
+    "title": "Coaching Website"
+  },
+  "nav": {
+    "skipToContent": "Ga naar de hoofdinhoud"
+  },
+  "language": {
+    "label": "Taal",
+    "switchTo": "Taal wijzigen naar {{language}}",
+    "names": {
+      "en": "Engels",
+      "nl": "Nederlands",
+      "sv": "Zweeds"
+    }
+  },
+  "placeholder": {
+    "heading": "Basisstructuur klaar.",
+    "body": "Dit is de lege projectstructuur — routering, vertalingen en toegankelijkheid zijn opgezet. Echte pagina's en inhoud volgen hierna."
+  }
+}

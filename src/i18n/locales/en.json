@@ -1,0 +1,21 @@
+{
+  "meta": {
+    "title": "Coaching Site"
+  },
+  "nav": {
+    "skipToContent": "Skip to main content"
+  },
+  "language": {
+    "label": "Language",
+    "switchTo": "Switch language to {{language}}",
+    "names": {
+      "en": "English",
+      "nl": "Dutch",
+      "sv": "Swedish"
+    }
+  },
+  "placeholder": {
+    "heading": "Boilerplate ready.",
+    "body": "This is the empty project shell — routing, translations, and accessibility scaffolding are wired up. Real pages and content come next."
+  }
+}
