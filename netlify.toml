@@ -1,0 +1,17 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+# Without this, Netlify serves the actual filesystem: visiting
+# yoursite.com/about directly (not by clicking a nav link, but by
+# refresh or typed URL) would 404, because no /about/index.html file
+# exists — React Router only creates that route in JavaScript, after
+# index.html has already loaded. This rule tells Netlify: for any path
+# it doesn't recognize as a real file, serve index.html anyway and let
+# React Router take over from there. Status 200 (not a redirect code
+# like 301/302) is deliberate — it keeps the URL as-is in the browser
+# instead of bouncing the visitor back to "/".
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
