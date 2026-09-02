@@ -1,25 +1,44 @@
 :root {
   color-scheme: light;
+ 
+  /* Brand palette — birch & forest.
+     -800/-dark variants exist purely so text/icons drawn in an accent
+     color keep enough contrast on light backgrounds; the base tone is
+     for larger fills (buttons, active states) where more area makes up
+     for a lower contrast ratio. Re-check with a contrast checker if you
+     shift any of these. */
+  --color-cream: #f7f3ea;
+  --color-surface: #ffffff;
+  --color-border: #e4ddcc;
+  --color-bark: #4a4038;
+  --color-charcoal: #2b2620;
+  --color-forest: #4a5d45;
+  --color-forest-dark: #384839;
+  --color-sage: #a3ad93;
+  --color-clay: #c17a56;
+  --color-clay-dark: #8a5638;
 }
-
+ 
 * {
   box-sizing: border-box;
 }
-
+ 
 body {
   margin: 0;
   font-family: system-ui, sans-serif;
+  background: var(--color-cream);
+  color: var(--color-charcoal);
 }
-
+ 
 /* Visible keyboard focus everywhere — WCAG 2.4.7 (Focus Visible).
    Never remove this without replacing it with something at least as
    visible; "outline: none" with nothing in its place is one of the
    most common WCAG failures in the wild. */
 :focus-visible {
-  outline: 3px solid #1b4dff;
+  outline: 3px solid var(--color-forest);
   outline-offset: 2px;
 }
-
+ 
 /* Skip link: hidden off-screen (not display:none — that would remove it
    from the accessibility tree and the tab order) until it receives
    keyboard focus, at which point it becomes visible at the top of the
@@ -29,22 +48,23 @@ body {
   left: -9999px;
   top: 0;
   z-index: 100;
-  background: #ffffff;
-  color: #111111;
+  background: var(--color-surface);
+  color: var(--color-charcoal);
   padding: 12px 20px;
-  border: 2px solid #1b4dff;
+  border: 2px solid var(--color-forest);
 }
-
+ 
 .skip-link:focus {
   left: 12px;
   top: 12px;
 }
-
+ 
 header {
   padding: 16px 24px;
-  border-bottom: 1px solid #dddddd;
+  background: var(--color-surface);
+  border-bottom: 1px solid var(--color-border);
 }
-
+ 
 .header-inner {
   display: flex;
   align-items: center;
@@ -52,7 +72,7 @@ header {
   gap: 24px;
   flex-wrap: wrap;
 }
-
+ 
 .main-nav ul {
   display: flex;
   gap: 20px;
@@ -60,45 +80,48 @@ header {
   margin: 0;
   padding: 0;
 }
-
+ 
 .main-nav a {
   text-decoration: none;
-  color: #111111;
+  color: var(--color-charcoal);
   padding: 4px 2px;
 }
-
+ 
 /* React Router's NavLink adds aria-current="page" to the active link
    automatically — this just gives that state a visible signal too, so
    sighted users get the same "you are here" information. */
 .main-nav a[aria-current='page'] {
   text-decoration: underline;
+  text-decoration-color: var(--color-forest);
   text-underline-offset: 4px;
   font-weight: 600;
+  color: var(--color-forest-dark);
 }
-
+ 
 .page-placeholder {
-  border: 2px dashed #bbbbbb;
+  border: 2px dashed var(--color-sage);
   border-radius: 4px;
   padding: 32px;
-  color: #444444;
+  background: var(--color-surface);
+  color: var(--color-bark);
 }
-
+ 
 .page-placeholder .eyebrow {
   text-transform: uppercase;
   letter-spacing: 0.06em;
   font-size: 0.75rem;
-  color: #8a6d1f;
+  color: var(--color-clay-dark);
   font-weight: 600;
   margin: 0 0 12px;
 }
-
+ 
 .site-footer {
   padding: 32px 24px;
-  color: #666666;
-  border-top: 1px solid #dddddd;
+  color: var(--color-bark);
+  border-top: 1px solid var(--color-border);
   margin-top: 48px;
 }
-
+ 
 .language-toggle {
   display: flex;
   gap: 8px;
@@ -106,20 +129,23 @@ header {
   margin: 0;
   padding: 0;
 }
-
+ 
 .language-toggle button {
   font: inherit;
   padding: 6px 12px;
-  border: 1px solid #111111;
-  background: #ffffff;
+  border: 1px solid var(--color-bark);
+  border-radius: 4px;
+  background: var(--color-surface);
+  color: var(--color-charcoal);
   cursor: pointer;
 }
-
+ 
 .language-toggle button[aria-current='true'] {
-  background: #111111;
-  color: #ffffff;
+  background: var(--color-forest);
+  border-color: var(--color-forest);
+  color: var(--color-cream);
 }
-
+ 
 main {
   max-width: 640px;
   margin: 0 auto;
