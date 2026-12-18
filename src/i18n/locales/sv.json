@@ -1,6 +1,6 @@
 {
   "meta": {
-    "title": "Coachningswebbplats"
+    "title": "Camiel Jalink Coaching"
   },
   "nav": {
     "skipToContent": "Hoppa till huvudinnehållet",
@@ -41,6 +41,7 @@
       "body": "Här kommer ett kontaktformulär eller en bokningslänk."
     },
     "notFound": {
+      "title": "Sidan hittades inte",
       "heading": "Sidan hittades inte.",
       "body": "Det finns inget på den här adressen.",
       "link": "Tillbaka till startsidan"

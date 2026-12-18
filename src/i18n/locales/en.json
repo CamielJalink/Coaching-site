@@ -1,6 +1,6 @@
 {
   "meta": {
-    "title": "Coaching Site"
+    "title": "Camiel Jalink Coaching"
   },
   "nav": {
     "skipToContent": "Skip to main content",
@@ -41,6 +41,7 @@
       "body": "This is where a contact form or booking link will go."
     },
     "notFound": {
+      "title": "Page not found",
       "heading": "Page not found.",
       "body": "There's nothing at this address.",
       "link": "Back to home"

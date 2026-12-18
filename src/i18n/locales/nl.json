@@ -1,6 +1,6 @@
 {
   "meta": {
-    "title": "Coaching Website"
+    "title": "Camiel Jalink Coaching"
   },
   "nav": {
     "skipToContent": "Ga naar de hoofdinhoud",
@@ -41,6 +41,7 @@
       "body": "Hier komt een contactformulier of boekingslink."
     },
     "notFound": {
+      "title": "Pagina niet gevonden",
       "heading": "Pagina niet gevonden.",
       "body": "Er is niets op dit adres.",
       "link": "Terug naar home"
