@@ -2,6 +2,39 @@
   command = "npm run build"
   publish = "dist"
 
+# Domain forwarding: camieljalink.com is the primary domain. The .nl
+# and .se domains (with and without www) are only aliases, which would
+# otherwise serve the same site at their own address (duplicate content
+# for search engines). These rules send visitors permanently (301) to
+# the same path on .com; :splat is whatever the * matched, so
+# camieljalink.nl/about lands on camieljalink.com/about.
+# force = true applies the rule even when a file exists at that path.
+# They must stay ABOVE the SPA catch-all below: Netlify uses the first
+# rule that matches, and "/*" matches everything.
+[[redirects]]
+  from = "https://camieljalink.nl/*"
+  to = "https://camieljalink.com/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://www.camieljalink.nl/*"
+  to = "https://camieljalink.com/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://camieljalink.se/*"
+  to = "https://camieljalink.com/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://www.camieljalink.se/*"
+  to = "https://camieljalink.com/:splat"
+  status = 301
+  force = true
+
 # Without this, Netlify serves the actual filesystem: visiting
 # yoursite.com/about directly (not by clicking a nav link, but by
 # refresh or typed URL) would 404, because no /about/index.html file
